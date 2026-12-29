@@ -1,0 +1,6 @@
+civic-portal-backend/vendor/
+civic-portal-backend/.env
+civic-portal-backend/composer.phar
+civic-portal-frontend/node_modules/
+civic-portal-frontend/dist/
+civic-portal-frontend/.env

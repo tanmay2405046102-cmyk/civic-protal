@@ -1,0 +1,73 @@
+/* LNavbar.css — Landing Page Navbar */
+
+.lnav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  background: rgba(6, 6, 8, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  animation: fadeIn 0.5s ease;
+}
+
+.lnav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.lnav-logo {
+  width: 28px;
+  height: 28px;
+}
+
+.lnav-name {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--white);
+  letter-spacing: 0.01em;
+}
+.lnav-name span { color: var(--lime); }
+
+.lnav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.lnav-link {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--gray-3);
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: var(--r-md);
+  transition: all 0.15s;
+}
+.lnav-link:hover { color: var(--white); background: var(--surface-2); }
+
+.lnav-cta {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--black);
+  background: var(--lime);
+  text-decoration: none;
+  padding: 6px 16px;
+  border-radius: var(--r-md);
+  transition: all 0.18s var(--ease-out);
+  margin-left: 4px;
+}
+.lnav-cta:hover { background: #d4f560; transform: translateY(-1px); color: var(--black); }
+
+@media (max-width: 580px) {
+  .lnav-links .lnav-link { display: none; }
+  .lnav { padding: 0 16px; }
+}
